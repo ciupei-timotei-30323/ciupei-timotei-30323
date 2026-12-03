@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+I'm a final-year B.Sc. student in **Automation and Applied Informatics** at the Technical University of Cluj-Napoca, focused on how software interacts with real hardware and underlying infrastructure. I take a first-principles, hands-on approach to engineering—equally comfortable debugging SPI communication on a microcontroller, configuring Linux services, or designing containerized REST APIs and automated data pipelines.<br><br>- 🤖 **Robotics & Embedded Systems:** Developed the core control application for an autonomous delivery robot prototype during my Embedded Systems Internship at **AROBS Transilvania Software**, integrating ROS 2 and SLAM Toolbox on a Raspberry Pi 5 with low-level STM32 motor control firmware over SPI.<br>- ⚙️ **Backend, Cloud & IoT Architecture:** Built full-stack and distributed systems including **ClubCheck** (a containerized C#/.NET, Node.js, and Next.js event discovery platform with AI-assisted extraction pipelines on Azure) and end-to-end hardware-to-cloud telemetry and security platforms using Arduino, ESP32, Python FastAPI, and PostgreSQL.<br>- 🛠️ **Core Stack:** `C#` · `Python` · `C` · `SQL` · `TypeScript` · `ASP.NET Core` · `FastAPI` · `ROS 2` · `STM32` · `Linux` · `Docker` · `PostgreSQL` · `Git`
 
-<!--
-**ciupei-timotei-30323/ciupei-timotei-30323** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://ro.linkedin.com/in/timotei-ciupei-16aa55342) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ciupei-timotei-30323&theme=great-gatsby&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=ciupei-timotei-30323&theme=great-gatsby&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ciupei-timotei-30323&theme=great-gatsby&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=ciupei-timotei-30323&icon=1&color=3)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
